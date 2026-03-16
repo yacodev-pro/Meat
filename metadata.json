@@ -1,0 +1,5 @@
+{
+  "name": "Meat",
+  "description": "A video conferencing application with waiting rooms and host controls.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
